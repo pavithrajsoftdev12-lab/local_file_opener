@@ -23,7 +23,7 @@ class _MyAppState extends State<MyApp> {
         _selectedFilePath = path;
       });
     } else {
-      print("no file selected");
+      debugPrint("no file selected");
     }
   }
 
@@ -34,7 +34,7 @@ class _MyAppState extends State<MyApp> {
         _selectedFilePath = path;
       });
     } else {
-      print("no file selected");
+      debugPrint("no file selected");
     }
   }
 
