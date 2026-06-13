@@ -1,7 +1,9 @@
 name: local_file_opener
 description: "A Flutter plugin to pick and open local files"
 version: 0.0.1
-homepage:
+homepage: https://github.com/pavithrajsoftdev12-lab/local_file_opener
+repository: https://github.com/pavithrajsoftdev12-lab/local_file_opener
+issue_tracker: https://github.com/pavithrajsoftdev12-lab/local_file_opener/issues
 
 environment:
   sdk: ^3.11.1
